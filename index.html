@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Azza 🎉</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body {
+      background: linear-gradient(180deg, #ffe0ef, #ffc1dc);
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 70px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      color: #c2185b;
+      margin-bottom: 20px;
+    }
+
+    .typing {
+      border-right: 3px solid #c2185b;
+      white-space: nowrap;
+      overflow: hidden;
+      width: 0;
+      animation: typing 4s steps(30, end) forwards, blink 0.7s infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    p {
+      font-size: 1.35rem;
+      color: #6a1b9a;
+      max-width: 720px;
+      line-height: 1.8;
+      animation: fadeUp 2s ease;
+    }
+
+    .highlight {
+      color: #ad1457;
+      font-weight: bold;
+    }
+
+    .btns {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      z-index: 1000;
+    }
+
+    .btns a {
+      display: inline-block;
+      margin: 6px;
+      padding: 10px 20px;
+      background: linear-gradient(45deg, #ff5fa2, #ff85c2);
+      color: white;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    }
+
+    /* Cake */
+    .cake {
+      width: 140px;
+      height: 95px;
+      background: linear-gradient(#ff8fab, #ff5f9e);
+      border-radius: 15px;
+      position: relative;
+      margin: 35px auto;
+      animation: float 3s ease-in-out infinite;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .cake::before {
+      content: '';
+      position: absolute;
+      top: -25px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 12px;
+      height: 25px;
+      background: #ffd700;
+      border-radius: 6px;
+      box-shadow: 0 0 15px gold;
+    }
+
+    /* Floating balloons & hearts */
+    .balloon, .heart {
+      position: absolute;
+      bottom: -100px;
+      animation: rise 10s linear infinite;
+      opacity: 0.8;
+    }
+
+    .balloon {
+      width: 40px;
+      height: 55px;
+      background: #ff6fae;
+      border-radius: 50% 50% 50% 50%;
+    }
+
+    .heart {
+      width: 30px;
+      height: 30px;
+      background: #ff4081;
+      transform: rotate(45deg);
+    }
+
+    .heart::before,
+    .heart::after {
+      content: '';
+      width: 30px;
+      height: 30px;
+      background: #ff4081;
+      border-radius: 50%;
+      position: absolute;
+    }
+
+    .heart::before { top: -15px; left: 0; }
+    .heart::after { left: -15px; top: 0; }
+
+    @keyframes rise {
+      from { transform: translateY(0); }
+      to { transform: translateY(-120vh); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-18px); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="btns">
+    <a href="#home">Home</a>
+    <a href="#wish">Wishes</a>
+    <a href="#surprise">Surprise</a>
+  </div>
+
+  <section id="home">
+    <h1 class="typing">🎉 Happy Birthday Azza Tiddiiii 🎉</h1>
+    <div class="cake"></div>
+    <p>
+      To the most wonderful sister in the world 💖<br>
+      <span class="highlight">Blessed to have you in my life, blessed to have you as my sister ✨</span>
+    </p>
+
+    <div class="balloon" style="left:10%; animation-duration:12s;"></div>
+    <div class="balloon" style="left:70%; animation-duration:9s;"></div>
+    <div class="heart" style="left:40%; animation-duration:8s;"></div>
+    <div class="heart" style="left:55%; animation-duration:11s;"></div>
+
+    <div class="flower f1"></div>
+    <div class="flower f2"></div>
+  </section>
+
+  <section id="wish">
+    <h1>💐 Birthday Wishes 💐</h1>
+    <div class="cake"></div>
+    <p>
+      Dear Azza,<br><br>
+      You are not just my sister, you are my best friend 💕<br>
+      Your smile makes everything brighter and your presence makes life beautiful.<br>
+      May your life always be filled with happiness, love, success, and peace 🌸<br>
+      May all your dreams come true ✨
+    </p>
+    <div class="flower f3"></div>
+    <div class="flower f4"></div>
+  </section>
+
+  <section id="surprise">
+    <h1>🎂 A Special Surprise 🎂</h1>
+    <div class="cake"></div>
+    <p>
+      Azza, you truly mean the world to me 🌍💖<br>
+      I am so grateful to have you as my sister.<br>
+      Stay happy, stay blessed, and keep shining like you always do ✨<br><br>
+      🎉 Happy Birthday Once Again 🎉<br>
+      (Sorry for the late wish 😭💞)
+    </p>
+    <footer>Made with endless love for Azza 💕</footer>
+  </section>
+
+</body>
+</html>
